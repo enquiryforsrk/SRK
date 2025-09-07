@@ -1,0 +1,2 @@
+BillDate,InvoiceNo,CustomerName,ProductName,Quantity,SellingPrice,Discount%,GST%,NetSales
+2025-09-01,INV001,John Doe,Paracetamol,10,20,5,12,190

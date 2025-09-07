@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRK Pharma & Surgical</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; }
+    header { background: #2c3e50; color: white; text-align: center; padding: 20px; }
+    nav a { margin: 0 15px; color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 40px; }
+    .banner { width: 100%; max-height: 300px; object-fit: cover; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+    th { background: #2c3e50; color: white; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SRK Pharma & Surgical</h1>
+    <nav>
+      <a href="#inventory">Inventory</a>
+      <a href="#sales">Sales</a>
+      <a href="#vendors">Vendors</a>
+      <a href="#internships">Internships & Projects</a>
+      <a href="#insights">Insights</a>
+    </nav>
+  </header>
+
+  <img src="images/banner.jpg" alt="Banner" class="banner"/>
+
+  <section id="inventory">
+    <h2>Inventory</h2>
+    <p>Track medicines, surgical items, expiry dates and stock levels.</p>
+    <iframe src="data/inventory.csv" width="100%" height="200"></iframe>
+  </section>
+
+  <section id="sales">
+    <h2>Sales</h2>
+    <p>Daily and monthly sales performance with revenue trends.</p>
+    <iframe src="data/sales.csv" width="100%" height="200"></iframe>
+  </section>
+
+  <section id="vendors">
+    <h2>Vendors</h2>
+    <p>Supplier details and purchase history.</p>
+    <iframe src="data/vendors.csv" width="100%" height="200"></iframe>
+  </section>
+
+  <section id="internships">
+    <h2>Internships & Projects</h2>
+    <p>Ongoing projects and student opportunities.</p>
+    <iframe src="data/internships.csv" width="100%" height="200"></iframe>
+  </section>
+
+  <section id="insights">
+    <h2>Business Insights</h2>
+    <p>Key metrics and success criteria for SRK operations.</p>
+    <iframe src="data/insights.csv" width="100%" height="200"></iframe>
+  </section>
+
+</body>
+</html>
